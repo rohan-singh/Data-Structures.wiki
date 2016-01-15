@@ -29,3 +29,14 @@ Operations
 Implementation
 - [Array based Stack] (https://github.com/rohan-singh/Data-Structures/blob/master/arrayStack.cpp)
 - [Linked based Stack] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedStack.cpp)
+
+######Queue ADT :
+Operations
+- Place an element at the rear of the queue.
+- Remove and return element at the front of the queue.
+- Return: A copy of the front element. 
+- Return: The number of elements in the queue.
+
+Implementation
+- [Array based Queue] (https://github.com/rohan-singh/Data-Structures/blob/master/arrayQueue.cpp)
+- [Linked based Queue] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedQueue.cpp)
