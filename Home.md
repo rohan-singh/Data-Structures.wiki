@@ -28,7 +28,7 @@ Operations
 
 Implementation
 - [Array based Stack] (https://github.com/rohan-singh/Data-Structures/blob/master/arrayStack.cpp)
-- [Linked based Stack] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedStack.cpp)
+- [Link based Stack] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedStack.cpp)
 
 ######Queue ADT :
 Operations
@@ -39,4 +39,4 @@ Operations
 
 Implementation
 - [Array based Queue] (https://github.com/rohan-singh/Data-Structures/blob/master/arrayQueue.cpp)
-- [Linked based Queue] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedQueue.cpp)
+- [Link based Queue] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedQueue.cpp)
