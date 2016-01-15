@@ -19,3 +19,13 @@ Implementation
 - [Array List] (https://github.com/rohan-singh/Data-Structures/blob/master/arrayList.cpp).
 - [Linked List] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedList.cpp).
 
+######Stack ADT :
+Operations
+- Push an element onto the top of the stack.
+- Pop an element from the top of the stack.
+- Return: A copy of the top element.
+- Return: The number of elements in the stack
+
+Implementation
+- [Array based Stack] (https://github.com/rohan-singh/Data-Structures/blob/master/arrayStack.cpp)
+- [Linked based Stack] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedStack.cpp)
