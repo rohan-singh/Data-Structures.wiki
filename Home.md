@@ -45,7 +45,6 @@ Implementation
 Operations
 - Insert a record
 - Remove and return a record
-- Remove and return an arbitrary record from dictionary
 - Return: A record matching "k" (NULL if none exists).
 - Return the number of records in the dictionary.
 
