@@ -40,3 +40,15 @@ Operations
 Implementation
 - [Array based Queue] (https://github.com/rohan-singh/Data-Structures/blob/master/arrayQueue.cpp)
 - [Link based Queue] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedQueue.cpp)
+
+######Dictionary ADT : 
+######Graph ADT :
+Operations
+- Initialize a graph of n vertices
+- Return: the number of vertices and edges
+- Return v’s first neighbour
+- Return v’s next neighbour
+- Set the weight for an edge
+- Delete an edge
+- Determine if an edge is in the graph
+- Return an edge’s weight
