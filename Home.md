@@ -42,6 +42,13 @@ Implementation
 - [Link based Queue] (https://github.com/rohan-singh/Data-Structures/blob/master/linkedQueue.cpp)
 
 ######Dictionary ADT : 
+Operations
+- Insert a record
+- Remove and return a record
+- Remove and return an arbitrary record from dictionary
+- Return: A record matching "k" (NULL if none exists).
+- Return the number of records in the dictionary.
+
 ######Graph ADT :
 Operations
 - Initialize a graph of n vertices
